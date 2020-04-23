@@ -3,18 +3,18 @@ Welcome to the Mobile_Programming_Term_Project wiki!
 # Proposal
 
 ## -Title
-       CloseT: 당신의 옷장에 가까이
+       '옷'nly for you
 
 ## -Team members information (+e-mail address)
        201533655 유정재 yy5538012@naver.com
        201533665 임홍재 iihhjj2002@naver.com
        201635807 김준호 inpie212@gmail.com
-       201635842 이철순
+       201635842 이철순 chirsoon@naver.com
 
 ## -Brief description
        Do you exactly remember what clothes are in your closet?
        Don't you spend too much time deciding what to wear in every morning?
-       With 'CloseT', you can check what clothes you have, find the best dress code by matching clothes one by one
+       With '옷'nly for you, you can check what clothes you have, find the best dress code by matching clothes one by one
 
 ## -Contents (in details)
        Category 1 : clothes
@@ -42,6 +42,14 @@ Welcome to the Mobile_Programming_Term_Project wiki!
 ## -Your timeline! 
        4.13~4.17 : creating team, selecting subject
        4.20~4.24 : creating wiki page, making and presenting proposal presentation
-       4.27~5.01 : designing GUI, constructing database
+       4.27~5.01 : designing GUI, database
        5.04~5.08 : searching image processing open API
+       5.11~5.15 : visualizing GUI, constructing database
+       5.25~5.29 : combining GUI, database
+       6.01~6.05 : applying image processing
+       6.08~6.13 : debugging
+       6.15~6.19 : completing prototype
+       6.22~6.26 : completing development
+       6.29~7.03 : preparing final presentation
+       7.06~7.10 : final presentation
        
