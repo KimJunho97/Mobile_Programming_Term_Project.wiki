@@ -27,11 +27,13 @@ Welcome to the Mobile_Programming_Term_Project wiki!
              1. if clothes are thrown away or lost, removing clothes from a closet
        Category 2 : cody
          1. clothes matching
-             1. when categories are selected, displaying clothes sorted by those categories
-             2. draging clothes on a user model
+             1. displaying registered clothes as a list by categories based on information about clothes
+             2. matching clothes on a user model
 
 ## -Key features (advantages)
-    Clothes : selecting categories to display 
-    Cody :
+       Clothes : displaying registered clothes as a list by categories based on information about clothes
+       Cody : finding the best dress code by matching clothes on a user model 
+
 ## -Required technologies for implementation
+
 ## -Your timeline!
