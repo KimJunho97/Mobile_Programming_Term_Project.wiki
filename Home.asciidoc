@@ -30,7 +30,8 @@ Welcome to the Mobile_Programming_Term_Project wiki!
              1. when categories are selected, displaying clothes sorted by those categories
              2. draging clothes on a user model
 
--Key features (advantages)
+## -Key features (advantages)
     Clothes : selecting categories to display 
--Required technologies for implementation
--Your timeline!
+    Cody :
+## -Required technologies for implementation
+## -Your timeline!
