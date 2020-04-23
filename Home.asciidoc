@@ -35,5 +35,8 @@ Welcome to the Mobile_Programming_Term_Project wiki!
        Cody : finding the best dress code by matching clothes on a user model 
 
 ## -Required technologies for implementation
+       Database
+       Image processing
+       Android GUI
 
 ## -Your timeline!
