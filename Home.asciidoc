@@ -6,10 +6,10 @@ Welcome to the Mobile_Programming_Term_Project wiki!
     ###'옷'nly for you
 
 ## -Team members information (+e-mail address)
-    + 201533655 유정재 yy5538012@naver.com
-    + 201533665 임홍재 iihhjj2002@naver.com
-    + 201635807 김준호 inpie212@gmail.com
-    + 201635842 이철순
+     201533655 유정재 yy5538012@naver.com
+     201533665 임홍재 iihhjj2002@naver.com
+     201635807 김준호 inpie212@gmail.com
+     201635842 이철순
 
 ##-Brief description
     Do you exactly remember what clothes are in your closet?
