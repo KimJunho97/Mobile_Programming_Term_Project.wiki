@@ -3,32 +3,32 @@ Welcome to the Mobile_Programming_Term_Project wiki!
 # Proposal
 
 ## -Title
-    '옷'nly for you
+       '옷'nly for you
 
 ## -Team members information (+e-mail address)
-     201533655 유정재 yy5538012@naver.com
-     201533665 임홍재 iihhjj2002@naver.com
-     201635807 김준호 inpie212@gmail.com
-     201635842 이철순
+       201533655 유정재 yy5538012@naver.com
+       201533665 임홍재 iihhjj2002@naver.com
+       201635807 김준호 inpie212@gmail.com
+       201635842 이철순
 
 ## -Brief description
-     Do you exactly remember what clothes are in your closet?
-     Don't you spend too much time deciding what to wear in every morning?
-     With '옷'nly for you, you can check what clothes you have, find the best dress code by matching clothes one by one
+       Do you exactly remember what clothes are in your closet?
+       Don't you spend too much time deciding what to wear in every morning?
+       With '옷'nly for you, you can check what clothes you have, find the best dress code by matching clothes one by one
 
 ## -Contents (in details)
        Category 1 : clothes
-         1. clothes registration
-             1. taking a picture of your clothes and registering them
-             2. entering information about clothes when registering them (ex : type, color, brand, price, proper situation)
-         2. clothes list
-             1. displaying registered clothes as a list by categories based on information about clothes
-         3. clothes removal
-             1. if clothes are thrown away or lost, removing clothes from a closet
+           1. clothes registration
+               1. taking a picture of your clothes and registering them
+               2. entering information about clothes when registering them (ex : type, color, brand, price, proper situation)
+           2. clothes list
+               1. displaying registered clothes as a list by categories based on information about clothes
+           3. clothes removal
+               1. if clothes are thrown away or lost, removing clothes from a closet
        Category 2 : cody
-         1. clothes matching
-             1. displaying registered clothes as a list by categories based on information about clothes
-             2. matching clothes on a user model
+           1. clothes matching
+               1. displaying registered clothes as a list by categories based on information about clothes
+               2. matching clothes on a user model
 
 ## -Key features (advantages)
        Clothes : displaying registered clothes as a list by categories based on information about clothes
@@ -39,4 +39,9 @@ Welcome to the Mobile_Programming_Term_Project wiki!
        Image processing
        Android GUI
 
-## -Your timeline!
+## -Your timeline! 
+       4.13~4.17 : creating team, selecting subject
+       4.20~4.24 : creating wiki page, making and presenting proposal presentation
+       4.27~5.01 : designing GUI, constructing database
+       5.04~5.08 : searching image processing open API
+       
