@@ -1,1 +1,36 @@
 Welcome to the Mobile_Programming_Term_Project wiki!
+
+Welcome to the Mobile_programming_term_project wiki!
+
+Proposal
+
+-Title
+    '옷'nly for you
+
+-Team members information (+e-mail address)
+    201533655 유정재 yy5538012@naver.com
+    201533665 임홍재 iihhjj2002@naver.com
+    201635807 김준호 inpie212@gmail.com
+    201635842 이철순
+
+-Brief description
+    Do you exactly remember what clothes are in your closet?
+    Don't you spend too much time deciding what to wear in every morning?
+    With '옷'nly for you, you can check what clothes you have, find the best dress code by matching clothes one by one
+
+-Contents (in details)
+    Category 1 : clothes
+        clothes registration
+            -> taking a picture of your clothes and registering them
+            -> entering information about clothes when registering them (ex : type, color, brand, price, proper situation)
+        clothes list
+            -> showing registered clothes as a list by categories based on information about clothes
+        clothes removal
+            -> if clothes are thrown away or lost, removing clothes from a closet
+    Category 2 : cody
+        clothes matching
+            -> when categories are selected, displaying clothes sorted by those categories
+            -> draging 
+-Key features (advantages)
+-Required technologies for implementation
+-Your timeline!
