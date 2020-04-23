@@ -16,11 +16,11 @@ Welcome to the Mobile_Programming_Term_Project wiki!
      Don't you spend too much time deciding what to wear in every morning?
      With '옷'nly for you, you can check what clothes you have, find the best dress code by matching clothes one by one
 
--Contents (in details)
-    Category 1 : clothes
-        clothes registration
-            -> taking a picture of your clothes and registering them
-            -> entering information about clothes when registering them (ex : type, color, brand, price, proper situation)
+## -Contents (in details)
+     1. Category 1 : clothes
+         1. clothes registration
+             1. -> taking a picture of your clothes and registering them
+             2. -> entering information about clothes when registering them (ex : type, color, brand, price, proper situation)
         clothes list
             -> displaying registered clothes as a list by categories based on information about clothes
         clothes removal
