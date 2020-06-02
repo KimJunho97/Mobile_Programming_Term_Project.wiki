@@ -1,6 +1,6 @@
 Welcome to the Mobile_Programming_Term_Project wiki!
 
-# Proposal
+# Progressed
 
 ## -Title
 CloseT: 당신의 옷장에 가까이
