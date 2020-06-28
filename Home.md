@@ -1,7 +1,5 @@
 Welcome to the Mobile_Programming_Term_Project wiki!
 
-# Progressed
-
 ## -Title
 CloseT: 당신의 옷장에 가까이
 
@@ -88,19 +86,6 @@ It doesn’t need selection, marking persons, and any input required.
 ### Others 
 Import photos from camera(original data) and album, and leftover functions
 
-### Android GUI
-Android GUI is the graphical and usually touch-sensitive display on a mobile device, such as smartphone or tablet, that allows the user to interact with the device’s apps, features, content and functions.
-
-## -Implementation 
-### Basic Screen
-![Basic Screen](https://github.com/KimJunho97/Mobile_Programming_Term_Project/blob/master/Presentation/%EA%B7%B8%EB%A6%BC1.png?raw=true)
-  
-### Cloth Management 
-![Cloth Management](https://github.com/KimJunho97/Mobile_Programming_Term_Project/blob/master/Presentation/%EA%B7%B8%EB%A6%BC2.png?raw=true)
-    
-### Cody
-![Cody](https://github.com/KimJunho97/Mobile_Programming_Term_Project/blob/master/Presentation/%EA%B7%B8%EB%A6%BC3.png?raw=true)
-
 ## -Member did
 ### Joint Part
 Coding of xml and java file.
@@ -126,28 +111,3 @@ Implementation of image processing. (grab cut)
 -Connect each activities
 
 -Progress ppt
-
-
-
-
-
-## -Your timeline! 
-
-4.13~4.17 : creating team, selecting subject
-       
-4.20~5.01 : creating wiki page, making and presenting proposal presentation
-       
-5.04~5.08 : Making XML files, studying image processing tool
-       
-5.11~5.15 : Continuing Making XML files, making login java file, studying image processing tool
-       
-5.17~5.29 : Constructing firebase(DBMS), connecting firebase with java files, making closet, cody java files, implementing image processing tool
-       
-6.01~6.12 : Implementing image processing tool, connecting firebase with java files, designing XML files, making progress presentation
-       
-6.15~6.26 : Designing XML files, debugging & Testing
-       
-6.29~7.03 : Preparing final presentation, finishing wiki page
-       
-7.06~7.10 : final presentation
-       
