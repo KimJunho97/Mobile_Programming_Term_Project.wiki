@@ -91,10 +91,14 @@ Import photos from camera(original data) and album, and leftover functions
 Coding of xml and java file.
  
 ### 유정재
-Firebase construction and integration (all parts of database)
+-Firebase construction and management (Implementing all parts that need database)
+
+-Final ppt
 
 ### 임홍재
-Implementation of image processing. (grab cut)
+-Implementation of image processing. (grab cut)
+
+-Fianl ppt
 
 ### 김준호
 -All design parts
