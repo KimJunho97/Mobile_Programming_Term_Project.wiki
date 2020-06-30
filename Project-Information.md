@@ -73,6 +73,18 @@ It doesn’t need selection, marking persons, and any input required.
 ### Others 
 Import photos from camera(original data) and album, and leftover functions
 
+## 'CloseT' Demo Image
+<img width="1651" alt="1" src="https://user-images.githubusercontent.com/57608392/86169270-52dbb980-bb54-11ea-8944-4521db829f00.png">
+<img width="1651" alt="2" src="https://user-images.githubusercontent.com/57608392/86169196-363f8180-bb54-11ea-94aa-477b1d81aa1c.png">
+<img width="1651" alt="3" src="https://user-images.githubusercontent.com/57608392/86169668-f200b100-bb54-11ea-8590-3526bded8782.png">
+<img width="1651" alt="4" src="https://user-images.githubusercontent.com/57608392/86169687-f7f69200-bb54-11ea-8685-a42f0cae1795.png">
+<img width="1651" alt="5" src="https://user-images.githubusercontent.com/57608392/86169692-f9c05580-bb54-11ea-83ab-ce0ece602c6c.png">
+<img width="1651" alt="6" src="https://user-images.githubusercontent.com/57608392/86169695-faf18280-bb54-11ea-825f-d15769a8c97c.png">
+
+
+## 'CloseT' Demo Video
+[Click here to watch demo video on YouTube](https://youtu.be/ULXj8qkyqBM)
+
 ## Member did
 ### Joint Part
 Coding of xml and java file.
@@ -92,15 +104,3 @@ Coding of xml and java file.
 - Avatar function
 - Connect each activities
 - Progress ppt
-
-## 'CloseT' Demo Image
-<img width="1651" alt="1" src="https://user-images.githubusercontent.com/57608392/86169270-52dbb980-bb54-11ea-8944-4521db829f00.png">
-<img width="1651" alt="2" src="https://user-images.githubusercontent.com/57608392/86169196-363f8180-bb54-11ea-94aa-477b1d81aa1c.png">
-<img width="1651" alt="3" src="https://user-images.githubusercontent.com/57608392/86169668-f200b100-bb54-11ea-8590-3526bded8782.png">
-<img width="1651" alt="4" src="https://user-images.githubusercontent.com/57608392/86169687-f7f69200-bb54-11ea-8685-a42f0cae1795.png">
-<img width="1651" alt="5" src="https://user-images.githubusercontent.com/57608392/86169692-f9c05580-bb54-11ea-83ab-ce0ece602c6c.png">
-<img width="1651" alt="6" src="https://user-images.githubusercontent.com/57608392/86169695-faf18280-bb54-11ea-825f-d15769a8c97c.png">
-
-
-## 'CloseT' Demo Video
-[Click here to watch demo video on YouTube](https://youtu.be/ULXj8qkyqBM)
