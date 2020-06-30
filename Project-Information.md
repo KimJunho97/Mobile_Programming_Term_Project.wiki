@@ -39,12 +39,6 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
 3. Support shopping
       1) If you screenshot and store the clothes you want to buy before buying clothes, you can check if they match well with your existing clothes by matching them with the clothes you already have.
 
-
- 
-                                   
-
-      
-
 ## Key features (advantages)
 ### Clothes
 1) Displaying registered clothes as a list by categories based on information about clothes.
@@ -54,8 +48,7 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
    (Taking with the camera) : since the data is saved as a file, it is imported as the original image, not as a thumbnail image
 
 ### Cody
-1) Finding the best dress code by matching    
-    clothes on a user model.
+1) Finding the best dress code by matching clothes on a user model.
 
 2) Selected cody can be saved in cody list.
 
@@ -70,10 +63,10 @@ You can match your clothes directly to customized modeling image.(with your face
 
 
 ## Required technologies for implementation
-### Database - Firebase
+### Database - *Firebase*
 Firebase is a real-time database on the network provided by Google Cloud Platform.
 
-### Image processing - Grab cut
+### Image processing - *Grab cut*
 Grab cut is an auto photo cutting software. 
 
 It doesn’t need selection, marking persons, and any input required.
