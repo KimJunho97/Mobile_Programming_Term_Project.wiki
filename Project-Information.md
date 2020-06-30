@@ -54,10 +54,11 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
 
 3) User’s face can be changed.
 
-### Difference with an existing application
-Ability to remove background from pictures and extract only clothing images. (Grabcut algorithm)
+### *Difference with an existing application*
+Ability to remove background from pictures and extract only clothing images. (*Grabcut algorithm*)
 
-You can match your clothes directly to customized modeling image.(with your face) 
+
+You can match your clothes directly to customized modeling image.(*with your face*) 
 
 
 
