@@ -16,14 +16,14 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
 ## Contents (in details)
 ### Cloth management           
 1. Clothes Registration
-   1) Taking a picture of your clothes and registering them.
-   2) Entering information about clothes when registering them. (ex. type, color, brand, price, proper situation..)
+- Taking a picture of your clothes and registering them.
+- Entering information about clothes when registering them. (ex. type, color, brand, price, proper situation..)
 
 2. Clothes List
-   1) Displaying registered clothes as a list by categories based on information about clothes.
+- Displaying registered clothes as a list by categories based on information about clothes.
 
 3. Clothes Removal
-   1) If clothes are thrown away or lost removing clothes from a closet.
+- If clothes are thrown away or lost removing clothes from a closet.
 
 **Simultaneously with**
 **Real time database (firebase)**
@@ -38,12 +38,6 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
 
 3. Support shopping
       1) If you screenshot and store the clothes you want to buy before buying clothes, you can check if they match well with your existing clothes by matching them with the clothes you already have.
-
-
- 
-                                   
-
-      
 
 ## -Key features (advantages)
 ### Clothes
