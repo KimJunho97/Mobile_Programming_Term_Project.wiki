@@ -16,7 +16,7 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
 ## Contents (in details)
 ### Cloth management           
 1. Clothes Registration
-1.1. Taking a picture of your clothes and registering them.
+   1.1. Taking a picture of your clothes and registering them.
       2) Entering information about clothes when registering them. (ex. type, color, brand, price, proper situation..)
 
 2. Clothes List
