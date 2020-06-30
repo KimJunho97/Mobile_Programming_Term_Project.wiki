@@ -93,28 +93,27 @@ Coding of xml and java file.
 ### 유정재
 -Firebase construction and management (Implementing all parts that need database)
 
--Final ppt
+-Making final ppt
 
 ### 임홍재
--Implementation of image processing. (grab cut)
+-Implementing image processing (grab cut) and gridview enumeration
 
--Fianl ppt
+-Making final ppt
 
 ### 김준호
--All design parts
+-Designing all parts
 
--Mange wiki page
+-Making initial and final wiki pages
        
--Proposal ppt 
+-Making proposal ppt
 
 ### 이철순
--Picture upload 
+-Implementing picture uploading and model functions 
        
--Avatar function
+-Connecting all activities
 
--Connect each activities
+-Making progress ppt
 
--Progress ppt
 
 ## Closet Demo Video
 -https://youtu.be/ULXj8qkyqBM
