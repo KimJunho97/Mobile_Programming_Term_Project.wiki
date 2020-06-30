@@ -111,3 +111,6 @@ Implementation of image processing. (grab cut)
 -Connect each activities
 
 -Progress ppt
+
+## Closet Demo Video
+-https://youtu.be/ULXj8qkyqBM
