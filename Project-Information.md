@@ -96,10 +96,11 @@ Coding of xml and java file.
 ## 'CloseT' Demo Image
 <img width="1651" alt="1" src="https://user-images.githubusercontent.com/57608392/86169270-52dbb980-bb54-11ea-8944-4521db829f00.png">
 <img width="1651" alt="2" src="https://user-images.githubusercontent.com/57608392/86169196-363f8180-bb54-11ea-94aa-477b1d81aa1c.png">
-<img width="1651" alt="3" src="https://user-images.githubusercontent.com/57608392/86169197-36d81800-bb54-11ea-9b3b-34b17dcbc8a3.png">
-<img width="1651" alt="4" src="https://user-images.githubusercontent.com/57608392/86169198-3770ae80-bb54-11ea-8c79-59f0a8f91343.png">
-<img width="1651" alt="5" src="https://user-images.githubusercontent.com/57608392/86169200-38a1db80-bb54-11ea-9e4a-dc110ca2fe71.png">
-<img width="1651" alt="6" src="https://user-images.githubusercontent.com/57608392/86169202-38a1db80-bb54-11ea-9497-74c459c0b9a4.png">
+<img width="1651" alt="3" src="https://user-images.githubusercontent.com/57608392/86169668-f200b100-bb54-11ea-8590-3526bded8782.png">
+<img width="1651" alt="4" src="https://user-images.githubusercontent.com/57608392/86169687-f7f69200-bb54-11ea-8685-a42f0cae1795.png">
+<img width="1651" alt="5" src="https://user-images.githubusercontent.com/57608392/86169692-f9c05580-bb54-11ea-83ab-ce0ece602c6c.png">
+<img width="1651" alt="6" src="https://user-images.githubusercontent.com/57608392/86169695-faf18280-bb54-11ea-825f-d15769a8c97c.png">
+
 
 ## 'CloseT' Demo Video
-<https://youtu.be/ULXj8qkyqBM>
+[Click here to watch demo video on YouTube](https://youtu.be/ULXj8qkyqBM)
