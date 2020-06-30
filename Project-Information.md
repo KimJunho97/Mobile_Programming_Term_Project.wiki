@@ -3,8 +3,11 @@ CloseT: 당신의 옷장에 가까이
 
 ## Team members information (+e-mail address)
 201533655 유정재 yy5538012@naver.com
+
 201533665 임홍재 iihhjj2002@naver.com
+
 201635807 김준호 inpie212@gmail.com
+
 201635842 이철순 chirsoon@naver.com
 
 ## Brief description
