@@ -90,18 +90,19 @@ Import photos from camera(original data) and album, and leftover functions
 ### Joint Part
 Coding of xml and java file.
 ### 유정재
-- Firebase construction and integration (all parts of database)
+- Firebase construction and management(Implementing all parts that need database)
+- Making final ppt
 
 ### 임홍재
-- Implementation of image processing. (grab cut)
+- Implementing image processing(grab cut) and gridview enumeration
+- Making final ppt
 
 ### 김준호
-- All design parts
-- Mange wiki page  
-- Proposal ppt 
+- Designing all parts
+- Making initial and final wiki pages
+- Making proposal ppt
 
 ### 이철순
-- Picture upload
-- Avatar function
-- Connect each activities
-- Progress ppt
+- Implementing picture uploading and model functions
+- Connecting all activities
+- Making progress ppt
