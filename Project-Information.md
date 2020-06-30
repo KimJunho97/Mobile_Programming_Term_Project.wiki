@@ -76,7 +76,11 @@ Import photos from camera(original data) and album, and leftover functions
 ## Member did
 ### Joint Part
 Coding of xml and java file.
- 
+
+|유정재|임홍재|김준호|이철순|
+|:--:|:---:|:--:|:--:|
+|ㅁㅁㅁ|ㅁㅁㅁ|ㄴㄴㄴ|ㅇㅇㅇ|
+
 ### 유정재
 - Firebase construction and integration (all parts of database)
 
