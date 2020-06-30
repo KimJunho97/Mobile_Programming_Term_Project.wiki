@@ -114,4 +114,3 @@ Implementation of image processing. (grab cut)
 
 ## Closet Demo Video
 -https://youtu.be/ULXj8qkyqBM
-<iframe width="640" height="360" src="https://youtu.be/ULXj8qkyqBM" frameborder="0" gesture="media" allowfullscreen=""></iframe>
