@@ -1,19 +1,19 @@
-##Title
+## Title
 CloseT: 당신의 옷장에 가까이
 
-##Team members information (+e-mail address)
+## Team members information (+e-mail address)
 201533655 유정재 yy5538012@naver.com
 201533665 임홍재 iihhjj2002@naver.com
 201635807 김준호 inpie212@gmail.com
 201635842 이철순 chirsoon@naver.com
 
-##Brief description
+## Brief description
 Do you exactly remember what clothes are in your closet?
 Don't you spend too much time deciding what to wear in every morning?
 
 With 'CloseT', you can check what clothes you have, find the best dress code by matching clothes one by one
 
-## -Contents (in details)
+## Contents (in details)
 ### Cloth management           
 1. Clothes Registration
       1) Taking a picture of your clothes and registering them.
