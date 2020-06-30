@@ -30,8 +30,8 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
 
 ### Cody
 1. Clothes matching
-      1) Displaying registered clothes as a list by categories based on information about clothes.
-      2) Matching clothes on a user model. (with the user’s face)
+1) Displaying registered clothes as a list by categories based on information about clothes.
+2) Matching clothes on a user model. (with the user’s face)
          
 2. Coordination list
       1) After creating the coordination, you can save it to the coordination list and view it anytime.
