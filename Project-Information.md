@@ -1,11 +1,11 @@
 ## Title
-**CloseT: 당신의 옷장에 가까이**
+CloseT: 당신의 옷장에 가까이
 
 ## Team members information (+e-mail address)
-- 201533655 유정재 yy5538012@naver.com
-- 201533665 임홍재 iihhjj2002@naver.com
-- 201635807 김준호 inpie212@gmail.com
-- 201635842 이철순 chirsoon@naver.com
+- 201533655 유정재 <yy5538012@naver.com>
+- 201533665 임홍재 <iihhjj2002@naver.com>
+- 201635807 김준호 <inpie212@gmail.com>
+- 201635842 이철순 <chirsoon@naver.com>
 
 ## Brief description
 Do you exactly remember what clothes are in your closet?   
@@ -16,22 +16,22 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
 ## Contents (in details)
 ### Cloth management           
 1. Clothes Registration
-- Taking a picture of your clothes and registering them.
-- Entering information about clothes when registering them. (ex. type, color, brand, price, proper situation..)
+      1) Taking a picture of your clothes and registering them.
+      2) Entering information about clothes when registering them. (ex. type, color, brand, price, proper situation..)
 
 2. Clothes List
-- Displaying registered clothes as a list by categories based on information about clothes.
+      1) Displaying registered clothes as a list by categories based on information about clothes.
 
 3. Clothes Removal
-- If clothes are thrown away or lost removing clothes from a closet.
+      1) If clothes are thrown away or lost removing clothes from a closet.
 
 **Simultaneously with**
 **Real time database (firebase)**
 
 ### Cody
 1. Clothes matching
-   1) Displaying registered clothes as a list by categories based on information about clothes.
-   2) Matching clothes on a user model. (with the user’s face)
+      1) Displaying registered clothes as a list by categories based on information about clothes.
+      2) Matching clothes on a user model. (with the user’s face)
          
 2. Coordination list
       1) After creating the coordination, you can save it to the coordination list and view it anytime.
@@ -39,7 +39,13 @@ With 'CloseT', you can check what clothes you have, find the best dress code by 
 3. Support shopping
       1) If you screenshot and store the clothes you want to buy before buying clothes, you can check if they match well with your existing clothes by matching them with the clothes you already have.
 
-## -Key features (advantages)
+
+ 
+                                   
+
+      
+
+## Key features (advantages)
 ### Clothes
 1) Displaying registered clothes as a list by categories based on information about clothes.
 
@@ -63,7 +69,7 @@ You can match your clothes directly to customized modeling image.(with your face
 
 
 
-## -Required technologies for implementation
+## Required technologies for implementation
 ### Database - Firebase
 Firebase is a real-time database on the network provided by Google Cloud Platform.
 
@@ -74,31 +80,26 @@ It doesn’t need selection, marking persons, and any input required.
 ### Others 
 Import photos from camera(original data) and album, and leftover functions
 
-## -Member did
+## Member did
 ### Joint Part
 Coding of xml and java file.
  
 ### 유정재
-Firebase construction and integration (all parts of database)
+- Firebase construction and integration (all parts of database)
 
 ### 임홍재
-Implementation of image processing. (grab cut)
+- Implementation of image processing. (grab cut)
 
 ### 김준호
--All design parts
-
--Mange wiki page
-       
--Proposal ppt 
+- All design parts
+- Mange wiki page  
+- Proposal ppt 
 
 ### 이철순
--Picture upload 
-       
--Avatar function
-
--Connect each activities
-
--Progress ppt
+- Picture upload
+- Avatar function
+- Connect each activities
+- Progress ppt
 
 ## Closet Demo Video
--https://youtu.be/ULXj8qkyqBM
+<https://youtu.be/ULXj8qkyqBM/>
