@@ -93,5 +93,13 @@ Coding of xml and java file.
 - Connect each activities
 - Progress ppt
 
-## Closet Demo Video
+## 'CloseT' Demo Image
+<img width="1651" alt="1" src="https://user-images.githubusercontent.com/57608392/86169270-52dbb980-bb54-11ea-8944-4521db829f00.png">
+<img width="1651" alt="2" src="https://user-images.githubusercontent.com/57608392/86169196-363f8180-bb54-11ea-94aa-477b1d81aa1c.png">
+<img width="1651" alt="3" src="https://user-images.githubusercontent.com/57608392/86169197-36d81800-bb54-11ea-9b3b-34b17dcbc8a3.png">
+<img width="1651" alt="4" src="https://user-images.githubusercontent.com/57608392/86169198-3770ae80-bb54-11ea-8c79-59f0a8f91343.png">
+<img width="1651" alt="5" src="https://user-images.githubusercontent.com/57608392/86169200-38a1db80-bb54-11ea-9e4a-dc110ca2fe71.png">
+<img width="1651" alt="6" src="https://user-images.githubusercontent.com/57608392/86169202-38a1db80-bb54-11ea-9497-74c459c0b9a4.png">
+
+## 'CloseT' Demo Video
 <https://youtu.be/ULXj8qkyqBM>
