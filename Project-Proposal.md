@@ -114,8 +114,8 @@ Coding of xml and java file.
 
 
 ## Closet Demo Video
-[![Watch the video](https://www.youtube.com/watch?v=ULXj8qkyqBM&feature=youtu.be)https://www.youtube.com/watch?v=ULXj8qkyqBM&feature=youtu.be.jpg)]
-[![Video Label](http://img.youtube.com/vi/watch?v=ULXj8qkyqBM&.jpg)](https://youtube/watch?v=ULXj8qkyqBM&) 
+[![Everything Is AWESOME](<img width="1100" alt="스크린샷 2020-07-01 오후 2 10 13" src="https://user-images.githubusercontent.com/57608392/86205426-c9a0a300-bba4-11ea-8a49-aff7f3f6dd45.png">
+)](https://youtu.be/ULXj8qkyqBM)
 
 
 <iframe width="640" height="360" src="https://www.youtube.com/watch?v=ULXj8qkyqBM&feature=youtu.be" frameborder="0" gesture="media" allowfullscreen=""></iframe>
