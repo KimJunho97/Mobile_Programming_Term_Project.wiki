@@ -115,3 +115,4 @@ Coding of xml and java file.
 
 ## Closet Demo Video
 <iframe width="640" height="360" src="https://www.youtube.com/embed/ULXj8qkyqBM"></iframe>
+[![SC2 Video](https://img.youtube.com/vi/ULXj8qkyqBM/0.jpg)](http://www.youtube.com/watch?v=ULXj8qkyqBM)
