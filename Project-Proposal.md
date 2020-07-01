@@ -114,7 +114,4 @@ Coding of xml and java file.
 
 
 ## Closet Demo Video
-[![Everything Is AWESOME](https://img.youtube.com/vi/ULXj8qkyqBM/0.jpg](https://youtube/ULXj8qkyqBM)
-
-
 <iframe width="420" height="345" src="https://www.youtube.com/embed/ULXj8qkyqBM"></iframe>
