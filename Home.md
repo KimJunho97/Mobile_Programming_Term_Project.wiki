@@ -86,7 +86,7 @@ Import photos from camera(original data) and album, and leftover functions
 
 
 ## 'CloseT' Demo Video
-[Click here to watch demo video on YouTube](https://youtu.be/ULXj8qkyqBM)
+[![Demo Video](https://img.youtube.com/vi/ULXj8qkyqBM/0.jpg)](http://www.youtube.com/watch?v=ULXj8qkyqBM)
 
 ## Member did
 ### Joint Part
