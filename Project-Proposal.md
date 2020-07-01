@@ -115,3 +115,6 @@ Coding of xml and java file.
 
 ## Closet Demo Video
 <iframe width="420" height="345" src="https://www.youtube.com/embed/ULXj8qkyqBM"></iframe>
+
+ <iframe src="https://www.youtube.com/embed/ULXj8qkyqBM"
+   width="560" height="315" frameborder="0" allowfullscreen></iframe>
