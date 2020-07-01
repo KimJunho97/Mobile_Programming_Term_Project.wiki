@@ -114,4 +114,6 @@ Coding of xml and java file.
 
 
 ## Closet Demo Video
-[![Watch the video](https://youtube/T-D1KVIuvjA)https://youtu.be/ULXj8qkyqBM)]
+[![Watch the video](https://youtube/ULXj8qkyqBM)https://youtube/ULXj8qkyqBM.jpg)]
+
+<iframe width="640" height="360" src="https://youtu.be/ULXj8qkyqBM" frameborder="0" gesture="media" allowfullscreen=""></iframe>
